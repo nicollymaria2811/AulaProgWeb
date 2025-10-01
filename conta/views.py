@@ -28,7 +28,7 @@ def excluir_conta(request):
         user = request.user
         logout(request)
         user.delete()
-        messages.sucess(request, 'Sua conta foi excluída com sucesso.')
+        messages.success(request, 'Sua conta foi excluída com sucesso.')
         return redirect('lista_produtos')
     
     return render(request, 'excluir_conta_confirm.html')
